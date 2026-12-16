@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkor Temple</title>
+    <link rel="stylesheet" href="/bootstrap-5.3.8/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/tp.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark header">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center gap-3" href="#">
+                <img src="/pic/logo.jpg" class="logo" alt="Logo">
+                <span id="title">Temples In Cambodia</span>
+            </a>
+            <div class="navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" id="home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#articleBody" >History</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contactForm" id="contactTitle">Contact</a>
+                    </li>
+                    <!-- Language -->
+                    <li class="nav-item dropdown ms-lg-3">
+                        <button class="btn btn-outline-light dropdown-toggle" data-bs-toggle="dropdown">
+                            🌐 Language
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SLIDESHOW ================= -->
+    <section class="hero">
+        <div class="slideshow">
+            <img src="/pic/bakheng.jpg" class="slide active" alt="Angkor Wat">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content container text-center">
+            <h1 id="heroTitle">Temple theat Heart of Cambodia</h1>
+            <p id="heroText">Famous temples with rich history in Cambodia.</p>
+        </div>
+    </section>
+    <!-- ================= WIKIPEDIA-STYLE TEMPLE ARTICLE SECTION ================= -->
+    <section class="container py-5" id="templeSection">
+        <h2 class="text-center section-title mb-4" id="famousTitle">
+            History Temples
+        </h2>
+        <hr>
+        <!-- Two-Column Layout: Left = Main Article, Right = Infobox -->
+        <div class="row g-4 align-items-start" id="articleBody">
+            <div class="col-lg-8 wiki-article">
+                <p id="para1">
+                  Phnom Bakheng Temple was built in 907 CE during the reign of King Yasovarman I. The temple sits atop a natural hill at the center of Yasodharapura, or Angkor I, located between Angkor Wat and Angkor Thom. From the base of the hill to the top of the temple, the height is 78 meters, and the temple sits between two other hills: Phnom Krom and Phnom Bok. Phnom Bakheng is a temple on a natural hill regarded as a mountain 
+                  temple with five cross-shaped towers and five tiers. It is located to the left along the road from Angkor Wat to Bayon Temple, making it a place that can attract many tourists at sunset. The temple was built in the late 9th century and early 10th century during the reign of King Yasovarman I (889–910), dedicated to Brahmanism/Hinduism. Phnom Bakheng hill is 65 meters high. Phnom Bakheng Temple has 109 towers/peaks and is 45 meters tall. 
+                  The temple represents Mount Meru. It has seven levels—the lower level, the five tiers, and the upper level—representing the seven heavens of Indra in Brahmanical mythology. A place where foreign tourists often gather before finishing their trip in Siem Reap Province, before nightfall, is Phnom Bakheng Temple, where hundreds of visitors gather each day to watch the sunset and view almost the entire Angkor landscape.
+                <hr>
+                This temple is truly unique because its 108 towers are arranged evenly, with 12 per tier and one large central tower on the upper level. Today, most of those towers have collapsed. The 12 towers on each tier represent the 12 animals of the zodiac year, while the 108 towers likely symbolize the four lunar phases, each lasting 27 days. From any cardinal direction, only 33 towers can be seen, representing the 33 gods in Brahmanism. 
+                The stairways leading up the temple are very steep, and along the stairways of all five tiers stand guardian lions. The temple is surrounded by a laterite enclosure wall with gopuras. In addition, there is a small northern shrine housing two lingas, along with two libraries. On this hill is a sacred footprint situated right in the middle of the entrance path to the temple. The central tower originally housed a Shiva linga and has entrance doors facing all four cardinal directions. 
+                The four towers on the upper tier also housed Shiva lingas, though they have entrances on only two sides. The central tower features Apsara carvings, and an inscription is located on the western side of the northern doorway of the central tower. According to inscriptions, Phnom Bakheng Temple stands at the very center of the city of Yasodharapura, which is confirmed by the discovery of traces of the old city wall dating to the late 9th century. The temple's original name was Yasodharagiri. 
+                Later, it was called Phnom Kandal ("Central Hill"), likely due to its middle position compared with Phnom Bok and Phnom Krom. Today, it is known as Phnom Bakheng Temple, a name first found in a temple inscription from the 16th century.
+                
+                <hr>
+            </div>
+            <!-- RIGHT COLUMN: Wikipedia-Style Infobox Card -->
+            <div class="col-lg-4">
+                <aside class="wiki-infobox border">
+                    <div class="wiki-infobox-header text-center fw-bold py-2 px-3" id="boxTitle">
+                        Phnom Bakheng Temple
+                    </div>
+                    <div class="p-2 text-center">
+                        <img src="/pic/bakh.jpg" alt="" class="img-fluid border">
+                    </div>
+
+                    <!-- Key-Value Details Table -->
+                    <table class="table table-sm table-borderless mb-0 wiki-infobox-table">
+                        <tbody>
+                            <tr>
+                                <th scope="row" id="lblName">Name:</th>
+                                <td id="valName">Phnom Bakheng Temple</td>
+                            </tr>
+                            <tr>
+                                <th scope="row" id="lblBuilder">Builder:</th>
+                                <td><a href="#" id="valBuilder">King Yasovarman I</a></td>
+                            </tr>
+                            <tr>
+                                <th scope="row" id="lblBuilt">Construction Period:</th>
+                                <td id="valBuilt">907 CE</td>
+                            </tr>
+                            <tr>
+                                <th scope="row" id="lblArch">Architecture:</th>
+                                <td id="valArch">Bayon style</td>
+                            </tr>
+                            <tr>
+                                <th scope="row" id="lblArt">Dedicated To:</th>
+                                <td id="valArt">Mahayana Buddhism</td>
+                            </tr>
+                            <tr>
+                                <th scope="row" id="lblRecord">Location:</th>
+                                <td>Angkor, Siem Reap Province</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </aside>
+            </div>
+        </div>
+    </section>
+<!-- ================= FOOTER ================= -->
+<footer class="footer pt-5 pb-4" id="contactSection">
+    <div class="container">
+        <div class="row g-4 text-start align-items-start">
+
+            <!-- ជួរឈរទី ១៖ Logo & ព័ត៌មានសង្ខេប -->
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                    <img src="/pic/logo.jpg" class="logo" alt="Logo">
+                    <h6 class="footer-title mb-0" id="footerBrandTitle">Temples In Cambodia</h6>
+                </div>
+                <p class="footer-text small mb-3" id="footerAbout">
+                    An educational bilingual guide exploring the history, architecture, and cultural heritage of Cambodia's ancient temples.
+                </p>
+                <p class="footer-note small mb-0" id="footerLocation">
+                    Location: Siem Reap &amp; Phnom Penh, Cambodia
+                </p>
+            </div>
+            <!-- ជួរឈរទី ២៖ Quick Links -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="footer-heading mb-3" id="footerLinksTitle">QUICK LINKS</h6>
+                <ul class="list-unstyled footer-links mb-0">
+                    <li><a href="#" id="footerHome">Home</a></li>
+                    <li><a href="#templeSection" id="footerTemples">Temples</a></li>
+                </ul>
+            </div>
+            <!-- ជួរឈរទី ៣ (ជំនួសកន្លែង Featured Sites)៖ ប្រអប់បញ្ចេញមតិ -->
+            <div class="col-lg-5 col-md-12">
+                <h6 class="footer-heading mb-2" id="contactTitle">CONTACT US / COMMENT</h6>
+                <p class="footer-note small mb-2" id="contactSubtitle">
+                    Have feedback, questions, or suggestions about Cambodian temples? Leave your comment below.
+                </p>
+                <form id="contactForm" onsubmit="submitComment(event)">
+                    <div class="row g-2 mb-2">
+                        <div class="col-sm-6">
+                            <label for="senderName" class="form-label small text-light mb-1" id="labelName">Your Name</label>
+                            <input type="text" class="form-control form-control-sm" id="senderName" placeholder="Enter your name" required>
+                        </div>
+                        <div class="col-sm-6">
+                            <label for="senderEmail" class="form-label small text-light mb-1" id="labelEmail">Email Address</label>
+                            <input type="email" class="form-control form-control-sm" id="senderEmail" placeholder="name@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="userComment" class="form-label small text-light mb-1" id="labelComment">Comment / Message</label>
+                        <textarea class="form-control form-control-sm" id="userComment" rows="2" placeholder="Write your comment or question here..." required></textarea>
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-between gap-2">
+                        <button type="submit" class="btn btn-primary btn-sm px-3" style="background: #8293ad; border: none;" id="submitCommentBtn">
+                            Send Comment
+                        </button>
+                        <span id="commentFeedback" class="small fw-semibold text-info"></span>
+                    </div>
+                </form>
+                <div class="mt-2" id="commentsList"></div>
+            </div>
+        </div>
+        <hr class="footer-divider my-4">
+        <div class="text-center">
+            <p class="mb-0 footer-copy" id="footerText">
+                © 2026 Temples In Cambodia | Explore Khmer Heritage
+            </p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

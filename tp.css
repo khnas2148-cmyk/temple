@@ -1,0 +1,408 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    overflow-x: hidden;
+}
+
+/* ================= HEADER & NAVBAR ================= */
+.header {
+    background: #8293ad;
+    padding: 8px 16px;
+    min-height: 60px;
+}
+
+.header .container-fluid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 18px;
+    font-weight: 600;
+    margin-right: 10px;
+    gap: 10px !important; /* Overrides Bootstrap gap-3 */
+    white-space: nowrap;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* Always Show Navbar Menu */
+.navbar-collapse {
+    display: flex !important;
+    flex-basis: auto;
+    flex-grow: 0;
+    align-items: center;
+}
+
+/* Menu Layout */
+.navbar-nav {
+    display: flex;
+    flex-direction: row !important;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 0;
+}
+
+/* Menu Text */
+.nav-link {
+    color: white !important;
+    font-size: 15px;
+    white-space: nowrap;
+    padding: 4px 6px !important;
+}
+
+.nav-link:hover {
+    opacity: 0.85;
+}
+
+/* Language Button & Floating Dropdown */
+.navbar .dropdown {
+    position: relative;
+    margin-left: 8px;
+    flex-shrink: 0;
+}
+
+.navbar .dropdown button {
+    white-space: nowrap;
+    font-size: 14px;
+    padding: 5px 10px;
+}
+
+.navbar-nav .dropdown-menu {
+    position: absolute !important;
+    right: 0;
+    left: auto;
+    margin-top: 6px;
+    z-index: 1050;
+}
+.hero {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slideshow {
+    position: absolute;
+    inset: 0;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: clamp(28px, 4vw, 55px);
+    font-weight: bold;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.hero-content .btn {
+    background: #8293ad;
+    border: none;
+}
+
+.hero-content .btn:hover {
+    background: #536780;
+}
+.section-title {
+    font-size: 35px;
+    font-weight: bold;
+    color: #25364d;
+}
+.temple-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.temple-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.temple-card .card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.temple-card .card-title {
+    font-size: 23px;
+    font-weight: bold;
+    color: #25364d;
+}
+
+.temple-card .btn {
+    background: #8293ad;
+    border: none;
+}
+
+.temple-card .btn:hover {
+    background: #536780;
+}
+
+/* ================= HISTORY ================= */
+.history-section {
+    background: #e8edf3;
+}
+
+.history-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.history-card:hover {
+    transform: translateY(-5px);
+}
+
+.history-img {
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    object-fit: cover;
+}
+
+.history-card .card-title {
+    font-size: 23px;
+    font-weight: bold;
+    color: #25364d;
+}
+
+.history-card .card-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+/* ================= ABOUT US ================= */
+.about-section {
+    background: #ffffff;
+}
+
+.about-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.about-box {
+    background: #f5f7fa;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.about-box-title {
+    font-size: 19px;
+    font-weight: bold;
+    color: #25364d;
+    margin-bottom: 10px;
+}
+
+.about-box-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+}
+/* ================= FOOTER ================= */
+.footer {
+    background: #25364d;
+    color: white;
+}
+
+.footer-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.footer-heading {
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #dbe4f0;
+}
+
+.footer-text,
+.footer-note {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #cbd5e1;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.footer-copy {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+.contact-section .section-title {
+    font-size: 28px;
+}
+
+.contact-subtitle {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .header {
+        padding: 6px 10px;
+        min-height: 54px;
+    }
+
+    .header .container-fluid {
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+
+    .logo {
+        width: 34px;
+        height: 34px;
+    }
+
+    .navbar-brand {
+        font-size: 13px;
+        gap: 6px !important;
+        margin-right: 6px;
+    }
+
+    .navbar-nav {
+        gap: 4px;
+    }
+
+    .nav-link {
+        font-size: 11.5px;
+        padding: 4px 4px !important;
+    }
+
+    .navbar .dropdown {
+        margin-left: 4px;
+    }
+
+    .navbar .dropdown button {
+        font-size: 11.5px;
+        padding: 4px 7px;
+    }
+
+    .hero {
+        height: 80vh;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .history-img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        width: 28px;
+        height: 28px;
+    }
+
+    .navbar-brand {
+        font-size: 11.5px;
+        gap: 5px !important;
+        margin-right: 4px;
+    }
+
+    .navbar-nav {
+        gap: 2px;
+    }
+
+    .nav-link {
+        font-size: 10.5px;
+        padding: 3px 3px !important;
+    }
+
+    .navbar .dropdown {
+        margin-left: 3px;
+    }
+
+    .navbar .dropdown button {
+        font-size: 10.5px;
+        padding: 3px 6px;
+    }
+}
